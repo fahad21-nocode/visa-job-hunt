@@ -5,3 +5,7 @@ __pycache__/
 /*.csv
 /*.json
 /*.txt
+
+# Run scratch: downloaded register and fetched pages
+memory/runs/*/register.csv
+memory/runs/*/govpage.html
